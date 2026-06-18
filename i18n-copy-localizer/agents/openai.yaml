@@ -1,0 +1,4 @@
+interface:
+  display_name: "I18n Copy Localizer"
+  short_description: "Localize Chinese product copy in spreadsheets"
+  default_prompt: "Use $i18n-copy-localizer to localize this Chinese product-copy spreadsheet into natural English while preserving all existing columns."
